@@ -1,0 +1,31 @@
+# depslib dependency file v1.0
+1762516825 source:c:\users\germa\onedrive\desktop\progra 1\parcial_2\parcial_2\funciones.cpp
+	<iostream>
+	<iomanip>
+	<cmath>
+	<clocale>
+	<cstdlib>
+	"funciones.h"
+
+1762516974 c:\users\germa\onedrive\desktop\progra 1\parcial_2\parcial_2\funciones.h
+	"Banco.h"
+
+1762516972 c:\users\germa\onedrive\desktop\progra 1\parcial_2\parcial_2\include\banco.h
+
+1762516827 source:c:\users\germa\onedrive\desktop\progra 1\parcial_2\parcial_2\src\banco.cpp
+	<iostream>
+	<iomanip>
+	<cmath>
+	<clocale>
+	<cstdlib>
+	"Banco.h"
+
+1762517130 source:c:\users\germa\onedrive\desktop\progra 1\parcial_2\parcial_2\main.cpp
+	<iostream>
+	<iomanip>
+	<cmath>
+	<clocale>
+	<cstdlib>
+	"Banco.h"
+	"funciones.h"
+
